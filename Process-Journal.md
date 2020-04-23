@@ -4,3 +4,6 @@ The concept of the single-player map is currently a colosseum that becomes more 
 
 # 2D Top-Down Map
 ### 4/22/2020
+A top-down map has been created of the Colosseum layout. The map presents a central hub room that the player returns to after every arena match. The arenas are locked and each become more difficult than the last. The easiest arena is already unlocked for the player to enter.  The arenas will be accessed once the player has received a key that will appear in the center of the ring once the enemies have been defeated. A temporary layout of the central hub and the arena placement has been provided on the map.
+
+2D Top-Down Map: https://github.com/VinylKnight/QuakeExpedition/wiki/2D-Top-Down-Map
