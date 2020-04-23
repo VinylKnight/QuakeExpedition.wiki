@@ -1,0 +1,3 @@
+# Quakelet Top Down
+The map will be a colosseum the player will go through to battle monsters and obtain keys. The main hub room will allow players to teleport to each new arena. The arenas will rise in difficulty as the player progresses through them and will contain four main gates from which enemies will spawn. The key will appear in the center once the enemies have been defeated and will place the player bag in the hub room of the Colosseum. The hub room will contain pickups to allow the player to restock on health and ammunition while the arenas will have hidden powerups to make fights easier.
+![Quakelet 2D Top-Down Map](https://user-images.githubusercontent.com/33336283/80060409-18222900-84f4-11ea-8d49-667083a9aad8.jpg)
