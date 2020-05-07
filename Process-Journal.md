@@ -18,3 +18,6 @@ A short journey through the Colosseum and the different layouts of the arena. A 
 
 link:https://youtu.be/GEk3kaXf9QQ
 
+# Enemy Entity Implementation
+### 5/6/2020
+
