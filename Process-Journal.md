@@ -18,6 +18,6 @@ A short journey through the Colosseum and the different layouts of the arena. A 
 
 link:https://youtu.be/GEk3kaXf9QQ
 
-# Enemy Entity Implementation
+# Enemy, item, and Door Entity Implementation
 ### 5/6/2020
-
+I have added Doors to each portal properly restricting players from leaving the arenas and from entering the incorrect arena at the wrong time. The doors activate once a player has successfully completed an arena and killed all of the enemies present. They will pass through a trigger as they leave arenas and open the next gate. Each arena has a weapon the player can collect and utilize in the next area. Ammunition and health have been placed in ample numbers to allow the player to appropriately fight the enemies as the encounters grow more difficult. The areas may be expanded in the future and the platforms and architecture of the second and third arenas will change. The change will be focused on creating greater concentration on the use of the environment to fight the enemies.
